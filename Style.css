@@ -1,0 +1,618 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'font1';
+    src: url(fonts/bootstrap-icons.woff2);
+}
+
+.navbar {
+    width: 100%;
+    box-shadow: 0px 1px 6px gray;
+    position: sticky;
+    top: 0rem;
+    z-index: 3;
+    background-color: white;
+}
+
+.navbar-brand {
+    position: relative;
+    left: 41.5rem;
+}
+
+.navbar-brand h3 {
+    color: #247cff;
+    font-weight: 700;
+    margin: 0;
+}
+
+.navbar-brand h6 {
+    color: #717275;
+    font-size: .7em;
+}
+
+.nav-link {
+    color: #717275;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.1em;
+    font-weight: 500;
+
+}
+
+.nav-link:hover {
+    color: black;
+}
+
+.navbar-nav1 {
+    position: relative;
+    left: 11rem;
+    gap: 1.3rem;
+}
+
+.navbar-nav2 {
+    position: relative;
+    left: 29rem;
+    gap: 1.3rem;
+}
+
+/* hero section */
+.carousel-item img {
+    height: 80vh;
+}
+
+.hero-text {
+    width: 50%;
+    height: 40vh;
+    background-color: white;
+    position: absolute;
+    top: 18.3rem;
+    left: 40.5rem;
+    z-index: 1;
+}
+
+.hero-text-head h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    padding-top: 2rem;
+    padding-left: 2rem;
+}
+
+.hero-carousel {
+    width: 30%;
+    position: absolute;
+    top: 0rem;
+    left: 10rem;
+}
+
+.hero-carousel-item h3 {
+    font-size: 3rem;
+    font-weight: 700;
+    padding: 2rem;
+    color: #247cff;
+}
+
+.hero-text-contain p {
+    padding-left: 2.1rem;
+    width: 90%;
+    font-size: 1.2em;
+}
+
+.hero-text-button button {
+    width: 100%;
+    height: 2.3rem;
+    margin-left: 2rem;
+    font-size: large;
+    background-color: transparent;
+    border: 1px solid gray;
+    color: #247cff;
+
+}
+
+.hero-text-num {
+    padding-left: 3.7rem;
+    padding-top: .1rem;
+}
+
+.hero-text-num i {
+    font-size: 1.6em;
+    padding-right: .6rem;
+    padding-top: .1rem;
+
+}
+
+/* about */
+.about-2-year {
+    width: 55%;
+    height: 100%;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 1px 1px 20px 1px rgba(0, 0, 0, 0.249);
+
+}
+
+.about-2-year p {
+    color: gray;
+    font-size: 1.4rem;
+    line-height: 2rem;
+    font-weight: 500;
+}
+
+.about-2-year p span {
+    color: #247cff;
+    font-size: 9rem;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* gallary */
+.photo-1 img {
+    width: 100%;
+    height: 50vh;
+    padding-top: 2rem;
+}
+
+/* timeline */
+.vaccine-1 {
+    width: 100%;
+    height: 10vh;
+    background-color: black;
+    border-top-left-radius: .2rem;
+    border-top-right-radius: .2rem;
+    display: flex;
+    justify-content: flex-end;
+
+}
+
+.vaccine-1-box {
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: black;
+    transform: rotate(45deg);
+    position: relative;
+    left: .4rem;
+}
+
+.vaccine-2-box {
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: black;
+    transform: rotate(45deg);
+    position: relative;
+    left: -.5rem;
+}
+
+.vaccine-1-contain p {
+    text-align: right;
+    font-size: 21px;
+    color: gray;
+    font-weight: 300;
+    padding-top: 1.2rem;
+    padding-right: 1.5rem;
+}
+
+.vaccine-box {
+    box-shadow: 1px 1px 20px 1px rgba(0, 0, 0, 0.249);
+    padding-bottom: .2rem;
+}
+
+.vaccine-2-img {
+    width: 5.5rem;
+    height: 5.5rem;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 1px 1px 20px 1px rgba(0, 0, 0, 0.249);
+}
+
+.vaccine-2-img img {
+    width: 60%;
+}
+
+.vaccine-2-line {
+    width: 1px;
+    height: 168vh;
+    background-color: rgba(128, 128, 128, 0.262);
+    position: absolute;
+    z-index: -1;
+}
+.vaccine-5-box {
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: rgb(0, 0, 0);
+    transform: rotate(45deg);
+    position: relative;
+    left: .7rem;
+}
+
+
+/* Our Patients */
+.carousel-slide {
+    width: 50%;
+    height: 48vh;
+}
+
+.Patients-head {
+    padding-left: 2rem;
+    padding-top: 2rem;
+}
+
+.Patients-head {
+    color: #247cff;
+
+}
+
+.Patients-contain p {
+    font-size: 21px;
+    color: rgb(255, 255, 255);
+    font-weight: 300;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 1.5rem;
+
+}
+
+.Patients-footer img {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    margin-top: 1.1rem;
+    margin-left: 2rem;
+}
+
+.Patients-footer h5 span {
+    color: #717275;
+    font-weight: 400;
+    padding-top: 10px;
+}
+
+.carousel-control-prev {
+    left: -100px;
+    filter: invert(1) hue-rotate(180deg);
+}
+
+.carousel-control-next {
+    left: 650px;
+    filter: invert(1) hue-rotate(180deg);
+}
+
+
+/* booking */
+#booking h3 {
+    padding-top: 6rem;
+}
+
+.booking-con {
+    width: 58%;
+}
+
+.name input {
+    width: 100%;
+    height: 5vh;
+    border: 1px solid rgba(128, 128, 128, 0.255);
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding-left: 1rem;
+    font-size: 1.1em;
+    color: gray;
+}
+
+.name2 textarea {
+    width: 100%;
+    height: 17vh;
+    border: 1px solid rgba(128, 128, 128, 0.255);
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding-left: 1rem;
+    font-size: 1.1em;
+    color: gray;
+}
+
+.name input:focus {
+    border: 5px solid rgba(13, 110, 253, 0.5);
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+    outline: none;
+}
+
+.name2 textarea:focus {
+    border: 5px solid rgba(13, 110, 253, 0.5);
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+    outline: none;
+}
+
+.book1 {
+    margin-top: 1.1rem;
+}
+
+.name button {
+    width: 20%;
+    height: 6vh;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+}
+
+.name button:hover {
+    background-color: #247cff;
+    border: none;
+}
+
+/* footer */
+.footer{
+    background-color: #f9f9f9;
+    margin-top: 6rem;
+}
+.footer-con{
+    margin-top: 6rem;
+}
+.opening-menu hr{
+    width: 90%;
+}
+.opening-menu h5{
+    color: #717275;
+    font-weight: 400;
+}
+.opening-inner2 h5{
+    color: #717275;
+    font-weight: 400;
+}
+.opening-inner{
+    display: flex;
+    gap: 11rem;
+}
+.opening-inner1{
+    display: flex;
+    gap: 19.8rem;
+}
+.opening-menu3{
+    padding-top: 12rem;
+}
+.opening-menu3 h5{
+     color: #717275;
+    font-weight: 00;
+    font-size: 1.1em;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 767px) {
+    .navbar-brand {
+        left: 3rem;
+        flex-direction: column;
+
+    }
+
+    .navbar-nav1 {
+        flex-direction: column;
+        left: 0rem;
+        gap: 0;
+    }
+
+    .navbar-nav2 {
+        flex-direction: column;
+        left: 0rem;
+        gap: 0;
+    }
+
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+        position: relative;
+        left: 9rem;
+    }
+
+
+    /* hero section */
+    .carousel-item img {
+        height: 30vh;
+    }
+
+    .hero-text {
+        top: 17rem;
+        left: 0rem;
+        width: 100%;
+    }
+
+    .hero-carousel {
+        width: 50%;
+    }
+
+    .hero-text-head h2 {
+        padding-top: 0rem;
+        padding-left: 2rem;
+    }
+
+    .hero-carousel-item h3 {
+        padding: 0rem;
+        padding-left: 2rem;
+    }
+
+    /* about section */
+    .about-1 {
+        margin-top: 19rem;
+    }
+
+    .about-2-year {
+        width: 70%;
+        height: 20rem;
+    }
+
+    /* gallary */
+    .photo-1 img {
+        width: 100%;
+        height: 25vh;
+        padding: 0rem;
+    }
+
+    /* timeline */
+    .Timeline-1 {
+        margin-top: 6rem;
+    }
+
+    .vaccine-1 {
+        justify-content: start;
+    }
+
+    .vaccine-box {
+        width: 70%;
+        position: absolute;
+        left: 8rem;
+    }
+
+    .vaccine-1-contain p {
+        text-align: left;
+        padding-left: 1rem;
+    }
+
+    .vaccine-1 h3 {
+        padding-left: 2rem;
+    }
+
+    .vaccine-1-box {
+        left: -14.4rem;
+    }
+
+    .vaccine-2-img {
+        position: absolute;
+        left: 2rem;
+        width: 4rem;
+        height: 4rem;
+    }
+
+    .vaccine-1-contain {
+        text-align: left;
+    }
+
+    .vaccine-date p {
+        position: absolute;
+        left: 8.2rem;
+        bottom: 1.5rem;
+
+    }
+
+    .vaccine-2-line {
+        position: absolute;
+        right: 11.1rem;
+        height: 252vh;
+    }
+
+    .time-2-row {
+        position: relative;
+        top: 20rem;
+    }
+
+    .time3-row {
+        padding-top: 45rem;
+    }
+
+    .vaccine-date-3 p {
+        position: relative;
+        top: -3rem;
+        left: 3.3rem;
+    }
+
+    .time4-row {
+        padding-top: 22rem;
+    }
+
+    .vaccine-date-4 p {
+        margin-top: -2rem;
+        margin-bottom: 2.3rem;
+        margin-left: 7rem;
+
+    }
+
+    .time5-row {
+        padding-top: 32rem;
+    }
+
+    .vaccine-date-4 p {
+        margin-top: -3rem;
+        margin-bottom: 2.3rem;
+        margin-left: 7.1rem;
+    }
+
+
+    .carousel-slide {
+        width: 100%;
+        height: 57vh;
+        margin-top: 16rem;
+    }
+
+    .carousel-control-prev {
+        left: 150px;
+        top: 460px;
+        filter: invert(1) hue-rotate(180deg);
+    }
+
+    .carousel-control-next {
+        top: 460px;
+        left: 240px;
+        filter: invert(1) hue-rotate(180deg);
+    }
+
+    .Patients-footer img {
+        width: 5rem;
+        height: 5rem;
+    }
+
+    #Patients-section h3 {
+        position: relative;
+        top: 16.6rem;
+    }
+
+    /* booking */
+    .booking-con {
+        width: 100%;
+    }
+    .book1{
+        margin: 0;
+    }
+    .name {
+        margin-top: .5rem;
+    }
+
+    .name2 {
+        margin-top: 1rem;
+    }
+    .name button{
+        width: 30%;
+    }
+
+
+    /* footer */
+    .opening-inner{
+        gap: 3rem   ;
+    }
+    .opening-inner h5{
+        font-size: 1.1em;
+    }
+    .opening-inner1{
+        gap: 11rem;
+    }
+    .opening-inner1 h5{
+        font-size: 1.1em;
+    }
+    .opening-inner2 {
+        margin-top: 1.7rem;
+    }
+    .opening-inner3{
+        margin-top: 1.7rem;
+    }
+    .opening-menu3{
+        padding-top: 2rem;
+    }
+
+}
